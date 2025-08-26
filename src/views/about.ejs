@@ -1,0 +1,341 @@
+<%- include('partials/header', { title: 'Giới thiệu - CRUD System', currentPage: 'about' }) %>
+
+<!-- Breadcrumb -->
+<nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item">
+            <a href="/home"><i class="fas fa-home"></i> Trang chủ</a>
+        </li>
+        <li class="breadcrumb-item active" aria-current="page">
+            <i class="fas fa-info-circle me-1"></i>Giới thiệu
+        </li>
+    </ol>
+</nav>
+
+<!-- Hero Section -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card border-0 bg-gradient">
+            <div class="card-body text-center py-5">
+                <h1 class="display-4 fw-bold mb-3">
+                    <i class="fas fa-info-circle text-primary me-3"></i>
+                    Về dự án CRUD System
+                </h1>
+                <p class="lead text-muted">
+                    Hệ thống quản lý người dùng hiện đại được phát triển với công nghệ tiên tiến
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Project Info -->
+<div class="row mb-5">
+    <div class="col-lg-8 mx-auto">
+        <div class="card">
+            <div class="card-header bg-transparent">
+                <h3 class="mb-0">
+                    <i class="fas fa-project-diagram me-2 text-primary"></i>
+                    Thông tin dự án
+                </h3>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <strong><i class="fas fa-tag me-2 text-primary"></i>Tên dự án:</strong>
+                        <p class="mb-0">CRUD Management System</p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <strong><i class="fas fa-code-branch me-2 text-success"></i>Phiên bản:</strong>
+                        <p class="mb-0">v2.0.0 TypeScript</p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <strong><i class="fas fa-user me-2 text-info"></i>Tác giả:</strong>
+                        <p class="mb-0">Nguyễn Văn Luân</p>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <strong><i class="fas fa-calendar me-2 text-warning"></i>Ngày tạo:</strong>
+                        <p class="mb-0">2024</p>
+                    </div>
+                    <div class="col-12 mb-3">
+                        <strong><i class="fas fa-align-left me-2 text-purple"></i>Mô tả:</strong>
+                        <p class="mb-0">
+                            Ứng dụng web quản lý người dùng với đầy đủ các chức năng CRUD (Create, Read, Update, Delete),
+                            được xây dựng bằng Node.js, TypeScript, Express.js và MySQL.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Technology Stack -->
+<div class="row mb-5">
+    <div class="col-12">
+        <h2 class="text-center mb-4">
+            <i class="fas fa-layer-group me-2 text-primary"></i>
+            Công nghệ sử dụng
+        </h2>
+    </div>
+    
+    <!-- Backend -->
+    <div class="col-lg-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-server me-2"></i>
+                    Backend Technologies
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fab fa-node-js fa-2x text-success me-3"></i>
+                            <div>
+                                <h6 class="mb-0">Node.js</h6>
+                                <small class="text-muted">Runtime Environment</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fab fa-js-square fa-2x text-warning me-3"></i>
+                            <div>
+                                <h6 class="mb-0">TypeScript</h6>
+                                <small class="text-muted">Type Safety</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fas fa-route fa-2x text-info me-3"></i>
+                            <div>
+                                <h6 class="mb-0">Express.js</h6>
+                                <small class="text-muted">Web Framework</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fas fa-database fa-2x text-primary me-3"></i>
+                            <div>
+                                <h6 class="mb-0">Sequelize</h6>
+                                <small class="text-muted">ORM</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Frontend -->
+    <div class="col-lg-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-desktop me-2"></i>
+                    Frontend Technologies
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="row g-3">
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fab fa-bootstrap fa-2x text-purple me-3"></i>
+                            <div>
+                                <h6 class="mb-0">Bootstrap 5</h6>
+                                <small class="text-muted">CSS Framework</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fab fa-js-square fa-2x text-warning me-3"></i>
+                            <div>
+                                <h6 class="mb-0">JavaScript</h6>
+                                <small class="text-muted">Interactivity</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fas fa-file-code fa-2x text-info me-3"></i>
+                            <div>
+                                <h6 class="mb-0">EJS</h6>
+                                <small class="text-muted">Template Engine</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="d-flex align-items-center p-3 bg-light rounded">
+                            <i class="fas fa-palette fa-2x text-danger me-3"></i>
+                            <div>
+                                <h6 class="mb-0">CSS3</h6>
+                                <small class="text-muted">Styling</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Features -->
+<div class="row mb-5">
+    <div class="col-12">
+        <h2 class="text-center mb-4">
+            <i class="fas fa-star me-2 text-primary"></i>
+            Tính năng chính
+        </h2>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="text-primary mb-3">
+                    <i class="fas fa-plus-circle fa-3x"></i>
+                </div>
+                <h5 class="card-title">Create (Tạo mới)</h5>
+                <p class="card-text">Thêm người dùng mới với form validation đầy đủ và bảo mật cao</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="text-success mb-3">
+                    <i class="fas fa-eye fa-3x"></i>
+                </div>
+                <h5 class="card-title">Read (Đọc)</h5>
+                <p class="card-text">Hiển thị danh sách người dùng với tìm kiếm và lọc realtime</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="text-warning mb-3">
+                    <i class="fas fa-edit fa-3x"></i>
+                </div>
+                <h5 class="card-title">Update (Cập nhật)</h5>
+                <p class="card-text">Chỉnh sửa thông tin người dùng một cách dễ dàng và trực quan</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="text-danger mb-3">
+                    <i class="fas fa-trash fa-3x"></i>
+                </div>
+                <h5 class="card-title">Delete (Xóa)</h5>
+                <p class="card-text">Xóa người dùng với xác nhận bảo mật để tránh thao tác nhầm lẫn</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="text-info mb-3">
+                    <i class="fas fa-search fa-3x"></i>
+                </div>
+                <h5 class="card-title">Advanced Search</h5>
+                <p class="card-text">Tìm kiếm thông minh với khả năng lọc theo nhiều tiêu chí</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card h-100 text-center">
+            <div class="card-body">
+                <div class="text-purple mb-3">
+                    <i class="fas fa-shield-alt fa-3x"></i>
+                </div>
+                <h5 class="card-title">Security</h5>
+                <p class="card-text">Bảo mật cao với mã hóa mật khẩu và validation đầy đủ</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- Contact & Links -->
+<div class="row">
+    <div class="col-lg-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-transparent">
+                <h5 class="mb-0">
+                    <i class="fas fa-address-card me-2 text-primary"></i>
+                    Thông tin liên hệ
+                </h5>
+            </div>
+            <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-user fa-lg text-primary me-3"></i>
+                    <div>
+                        <strong>Tác giả:</strong> Nguyễn Văn Luân
+                    </div>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <i class="fas fa-envelope fa-lg text-info me-3"></i>
+                    <div>
+                        <strong>Email:</strong> luan@example.com
+                    </div>
+                </div>
+                <div class="d-flex align-items-center">
+                    <i class="fab fa-github fa-lg text-dark me-3"></i>
+                    <div>
+                        <strong>GitHub:</strong> github.com/luannguyen
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-lg-6 mb-4">
+        <div class="card h-100">
+            <div class="card-header bg-transparent">
+                <h5 class="mb-0">
+                    <i class="fas fa-rocket me-2 text-success"></i>
+                    Hành động
+                </h5>
+            </div>
+            <div class="card-body">
+                <p class="text-muted mb-4">Bắt đầu khám phá các tính năng của hệ thống:</p>
+                <div class="d-grid gap-2">
+                    <a href="/crud" class="btn btn-primary">
+                        <i class="fas fa-user-plus me-2"></i>
+                        Thêm người dùng mới
+                    </a>
+                    <a href="/get-crud" class="btn btn-success">
+                        <i class="fas fa-users me-2"></i>
+                        Xem danh sách người dùng
+                    </a>
+                    <a href="/home" class="btn btn-info">
+                        <i class="fas fa-chart-bar me-2"></i>
+                        Xem dashboard
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.text-purple {
+    color: #8b5cf6 !important;
+}
+
+
+</style>
+
+<%- include('partials/footer') %>

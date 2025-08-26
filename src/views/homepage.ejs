@@ -1,0 +1,61 @@
+<%- include('partials/header', { title: 'Trang chủ - CRUD System', currentPage: 'home' }) %>
+
+<!-- Breadcrumb -->
+<nav aria-label="breadcrumb" class="mb-4">
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item active" aria-current="page">
+            <i class="fas fa-home me-1"></i>Trang chủ
+        </li>
+    </ol>
+</nav>
+
+<!-- Welcome Section -->
+<div class="row mb-5">
+    <div class="col-12">
+        <div class="card border-0 bg-gradient">
+            <div class="card-body text-center py-5">
+                <div class="row align-items-center">
+                    <div class="col-md-8 mx-auto">
+                        <h1 class="display-4 fw-bold mb-3">
+                            <i class="fas fa-rocket text-primary me-3"></i>
+                            Chào mừng đến với CRUD System
+                        </h1>
+                        <p class="lead text-muted mb-4">
+                            Hệ thống quản lý người dùng hiện đại được phát triển với TypeScript, Node.js và Bootstrap 5
+                        </p>
+                        <div class="d-flex flex-wrap justify-content-center gap-3">
+                            <a href="/crud" class="btn btn-primary btn-lg">
+                                <i class="fas fa-user-plus me-2"></i>
+                                Thêm người dùng mới
+                            </a>
+                            <a href="/get-crud" class="btn btn-outline-primary btn-lg">
+                                <i class="fas fa-users me-2"></i>
+                                Xem danh sách
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<script>
+// Add fade-in animation to cards
+document.addEventListener('DOMContentLoaded', function() {
+    const cards = document.querySelectorAll('.card');
+    cards.forEach((card, index) => {
+        setTimeout(() => {
+            card.classList.add('fade-in');
+        }, index * 100);
+    });
+});
+</script>
+
+<%- include('partials/footer') %>
